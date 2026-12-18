@@ -1,21 +1,28 @@
-# Hi, I'm Batuhan
+# Batuhan Demir
 
-I'm the creator of **[Sohedra](https://sohedra.com)**: Svelte for the web and for native apps.
-Software engineer in Istanbul, working on it full time.
+Full-stack engineer. I've been building B2B web apps for 4 years, mostly on the frontend, with
+TypeScript (Angular, Svelte, React) and Java / Spring Boot.
 
 ## Sohedra
 
-- **UI components:** headless, accessible components for Svelte and SvelteKit.
-- **Router:** a typed router for client-side Svelte apps.
-- **Native apps:** a framework that builds iOS and Android apps from Svelte, rendering real
-  native views through [Lynx](https://lynxjs.org).
+[Sohedra](https://github.com/sohedra/sohedra) is a set of open-source libraries that bring Svelte
+beyond the browser.
 
-The components and the router keep one API on the web and in native apps. Sohedra is open source
-(Apache-2.0) and early. If it helps you, [sponsor the work](https://github.com/sponsors/feroxbyte).
+- **Lynx binding:** runs Svelte 5 apps on iOS, Android, desktop and web through [Lynx](https://lynxjs.org).
+- **OpenTUI binding:** runs Svelte apps in the terminal.
+- **Web API polyfills for Lynx**, tested against WPT and test262.
+- **Headless, accessible components** inspired by Base UI, with web, Lynx and terminal versions.
 
-**Stack:** TypeScript, Svelte, SvelteKit, Lynx, Cloudflare Workers.
+A typed router and a native app framework are planned. Sohedra is Apache-2.0. If it helps you,
+you can [sponsor the work](https://github.com/sponsors/feroxbyte).
 
-## Work with me
+## Before Sohedra
 
-Open to frontend roles and contract work:
-[feroxbyte@gmail.com](mailto:feroxbyte@gmail.com) · [batuhandemir.com](https://batuhandemir.com)
+At Thermity I built the web apps of a campaign management platform for a mobile operator,
+including a drag-and-drop journey builder. Before that, I worked on an Angular trading app at a
+cryptocurrency exchange.
+
+## Contact
+
+Open to full-time and B2B contract roles, remote on EU hours or in Istanbul.
+[feroxbyte@gmail.com](mailto:feroxbyte@gmail.com) · [batuhandemir.com](https://batuhandemir.com) · [LinkedIn](https://linkedin.com/in/batuhandmr)
