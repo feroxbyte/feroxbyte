@@ -21,8 +21,3 @@ you can [sponsor the work](https://github.com/sponsors/feroxbyte).
 At Thermity I built the web apps of a campaign management platform for a mobile operator,
 including a drag-and-drop journey builder. Before that, I worked on an Angular trading app at a
 cryptocurrency exchange.
-
-## Contact
-
-Open to full-time and B2B contract roles, remote on EU hours or in Istanbul.
-[feroxbyte@gmail.com](mailto:feroxbyte@gmail.com) · [batuhandemir.com](https://batuhandemir.com) · [LinkedIn](https://linkedin.com/in/batuhandmr)
